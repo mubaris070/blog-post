@@ -1,0 +1,61 @@
+body {
+  background: linear-gradient(to bottom right, rgb(174, 155, 155), rgb(175, 175, 73));
+  height: 100vh;
+}
+.blog{
+  text-align: center;
+}
+.crtblg{
+  text-align: center;
+}
+.form{
+  text-align: center;
+}
+.input {
+  margin-bottom: 20px;
+  border: none;              
+  border-radius: 5px;       
+  height: 30px;
+  width: 400px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3); 
+  padding: 5px 10px;    
+  background-color: azure;
+    font-style: italic;
+      font-size: medium;  
+}
+
+.text{
+    margin-bottom: 20px;
+  border: none;              
+  border-radius: 5px;       
+  height: 120px;
+  width: 400px;
+  box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3); 
+  padding: 5px 10px; 
+  background-color: azure;
+  font-style: italic;
+  font-size: large;
+
+}
+.btn{
+
+  border: none;
+  border-radius: 5px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3); 
+    height: 30px;
+    width: 100px;
+    cursor: pointer;
+    font-style: italic;
+}
+
+.title{
+  font-size: larger;
+  font-style: oblique;
+  padding-bottom: 0%;
+  margin-bottom: 0%;
+
+}
+.body{
+  font-size: 18px;
+
+}
